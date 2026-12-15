@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan - Permata Intan Martapura - 2510020153</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Permata<span>Intan</span></a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Buka menu"
+            aria-expanded="false">&#9776;</button>
+        <nav>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="pesan.html" class="aktif">Pesan</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <h1 class="judul-bagian">Formulir Pemesanan</h1>
+        <form class="form-pesan" id="formPesan" action="#" method="post">
+            <fieldset>
+                <legend>Data Pemesan</legend>
+                <p>
+                    <label for="nama">Nama Lengkap</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="contoh: Siti Aisyah" required>
+                </p>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" placeholder="contoh: siti@email.com" required>
+                </p>
+                <p>
+                    <label for="wa">Nomor WhatsApp</label><br>
+                    <input type="tel" id="wa" name="wa" placeholder="08xxxxxxxxxx" required>
+                </p>
+                <p>
+                    <label for="alamat">Alamat Pengantaran</label><br>
+                    <textarea id="alamat" name="alamat" rows="3" required></textarea>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Detail Pesanan</legend>
+                <p>
+                    <label for="perhiasan">Pilih Perhiasan</label><br>
+                    <select id="perhiasan" name="perhiasan">
+                        <option value="350000">Cincin Kecubung - Rp350.000</option>
+                        <option value="1250000">Cincin Zamrud - Rp1.250.000</option>
+                        <option value="475000">Kalung Mutiara - Rp475.000</option>
+                        <option value="2850000">Liontin Intan - Rp2.850.000</option>
+                        <option value="185000">Gelang Akik - Rp185.000</option>
+                        <option value="650000">Anting Safir - Rp650.000</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="jumlah">Jumlah</label><br>
+                    <input type="number" id="jumlah" name="jumlah" min="1" value="1">
+                </p>
+                <p>
+                    <label for="tanggal">Tanggal Antar</label><br>
+                    <input type="date" id="tanggal" name="tanggal" required>
+                </p>
+                <p>
+                    Metode Pembayaran:<br>
+                    <input type="radio" id="cod" name="bayar" value="cod" checked>
+                    <label for="cod">Bayar di tempat (COD)</label><br>
+                    <input type="radio" id="transfer" name="bayar" value="transfer">
+                    <label for="transfer">Transfer bank</label>
+                </p>
+                <p>
+                    <input type="checkbox" id="kotak" name="kotak">
+                    <label for="kotak">Tambah kotak hadiah (gratis)</label>
+                </p>
+            </fieldset>
+
+            <p class="total">Total Bayar: <span id="total">Rp360.000</span></p>
+            <p class="rincian-harga" id="rincian"></p>
+            <p id="pesanError" class="error"></p>
+
+            <p>
+                <button type="submit">Kirim Pesanan</button>
+                <button type="reset">Ulangi</button>
+            </p>
+        </form>
+
+        <div id="ringkasan" class="ringkasan"></div>
+    </main>
+
+    <footer class="footer">
+        <p>Alamat: Jl. Ahmad Yani Km 39, Martapura, Kalimantan Selatan</p>
+        <p>WhatsApp: <a href="https://wa.me/6281645446242" target="_blank" rel="noopener">0816-4544-6242</a></p>
+        <p>Yoga Prasetio &middot; 2510020153</p>
+        <p>&copy; 2026 Permata Intan Martapura</p>
+    </footer>
+    <button type="button" id="keAtas" class="ke-atas" aria-label="Kembali ke atas">&uarr; Ke Atas</button>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

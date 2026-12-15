@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Permata Intan Martapura - 2510020153</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Permata<span>Intan</span></a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Buka menu"
+            aria-expanded="false">&#9776;</button>
+        <nav>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html" class="aktif">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <section>
+            <h2 class="judul-bagian">Lokasi Cabang</h2>
+            <div class="tabel-bungkus">
+                <table class="tabel-produk">
+                    <caption>Daftar cabang Permata Intan Martapura</caption>
+                    <thead>
+                        <tr>
+                            <th>Kota</th>
+                            <th>Nama Cabang</th>
+                            <th>Alamat</th>
+                            <th>Jam Buka</th>
+                            <th>Telepon</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Martapura</td>
+                            <td>Cabang Pusat</td>
+                            <td>Jl. Ahmad Yani Km 39</td>
+                            <td>08.00 - 17.00 WITA</td>
+                            <td>0511-000-0001</td>
+                        </tr>
+                        <tr>
+                            <td>Cabang Pasar Intan</td>
+                            <td>Jl. Pasar Batu No. 7</td>
+                            <td>09.00 - 16.00 WITA</td>
+                            <td>0511-000-0002</td>
+                        </tr>
+                        <tr>
+                            <td>Banjarmasin</td>
+                            <td>Cabang Veteran</td>
+                            <td>Jl. Veteran No. 15</td>
+                            <td>10.00 - 20.00 WITA</td>
+                            <td>0511-000-0003</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="5">* Semua cabang tutup pada hari libur nasional.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="judul-bagian">Kritik dan Saran</h2>
+            <form class="form-pesan" action="#" method="post">
+                <fieldset>
+                    <legend>Form Kritik dan Saran</legend>
+                    <p>
+                        <label for="nama">Nama</label><br>
+                        <input type="text" id="nama" name="nama" placeholder="contoh: Siti Aisyah" required>
+                    </p>
+                    <p>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" placeholder="contoh: siti@email.com" required>
+                    </p>
+                    <p>
+                        <label for="kategori">Kategori</label><br>
+                        <select id="kategori" name="kategori" required>
+                            <option value="">-- Pilih kategori --</option>
+                            <option value="produk">Produk</option>
+                            <option value="pelayanan">Pelayanan</option>
+                            <option value="pengiriman">Pengiriman</option>
+                            <option value="lainnya">Lainnya</option>
+                        </select>
+                    </p>
+                    <p>
+                        Penilaian (1 = kurang, 5 = sangat baik):<br>
+                        <input type="radio" id="nilai1" name="nilai" value="1" required>
+                        <label for="nilai1">1</label>
+                        <input type="radio" id="nilai2" name="nilai" value="2">
+                        <label for="nilai2">2</label>
+                        <input type="radio" id="nilai3" name="nilai" value="3">
+                        <label for="nilai3">3</label>
+                        <input type="radio" id="nilai4" name="nilai" value="4">
+                        <label for="nilai4">4</label>
+                        <input type="radio" id="nilai5" name="nilai" value="5">
+                        <label for="nilai5">5</label>
+                    </p>
+                    <p>
+                        <label for="saran">Saran</label><br>
+                        <textarea id="saran" name="saran" rows="4" required></textarea>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="hubungi" name="hubungi">
+                        <label for="hubungi">Saya bersedia dihubungi kembali</label>
+                    </p>
+                </fieldset>
+                <p>
+                    <button type="submit">Kirim</button>
+                    <button type="reset">Ulangi</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Alamat: Jl. Ahmad Yani Km 39, Martapura, Kalimantan Selatan</p>
+        <p>WhatsApp: <a href="https://wa.me/6281645446242" target="_blank" rel="noopener">0816-4544-6242</a></p>
+        <p>Yoga Prasetio &middot; 2510020153</p>
+        <p>&copy; 2026 Permata Intan Martapura</p>
+    </footer>
+    <button type="button" id="keAtas" class="ke-atas" aria-label="Kembali ke atas">&uarr; Ke Atas</button>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
